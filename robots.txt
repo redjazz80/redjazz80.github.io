@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redjazz80.github.io/sitemap.xml
