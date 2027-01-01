@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>레드재즈피아노 | 주안역 1분 22주년 성인 취미 피아노·기타 학원</title>
+  <meta name="description" content="인천 미추홀구 주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층(지하주차장 이용 가능). 22주년 성인 취미 전문 1:1 피아노·기타 레슨, 원하는 장르 병행 수업 가능, 연습실 확장·평일/주말 예약 없이 무제한 이용, 3개월 등록 시 5만원 할인.">
+  <meta name="keywords" content="주안 피아노학원, 주안역 피아노, 주안동 피아노학원, 주안 실용음악학원, 주안동 음악학원, 주안 성인피아노, 인천 성인피아노, 주안 기타학원, 미추홀구 피아노학원, 십정동 피아노학원, 도화동 피아노학원, 간석동 피아노학원, 송림동 실용음악학원, 레드재즈피아노">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="레드재즈피아노 | 주안역 1분 22주년 성인 취미 피아노·기타 학원">
+  <meta property="og:description" content="주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층(지하주차장 이용 가능). 22주년 성인 취미 전문 1:1 피아노·기타 레슨, 원하는 장르 병행 수업 가능, 연습실 확장·평일/주말 예약 없이 무제한 이용, 3개월 등록 시 5만원 할인.">
+  <meta property="og:image" content="logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicSchool",
+    "name": "레드재즈피아노",
+    "description": "인천 미추홀구 주안역 1분 22주년 성인 취미 전문 1:1 피아노·기타 학원. 원하는 장르 병행 수업 가능, 연습실 확장·평일/주말 예약 없이 자유롭게 무제한 이용.",
+    "telephone": "+82-32-442-9984",
+    "foundingDate": "2005",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "KR",
+      "addressRegion": "인천광역시",
+      "addressLocality": "미추홀구",
+      "streetAddress": "주안로 108 경향프라자 6층"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "12:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "11:00",
+        "closes": "16:00"
+      }
+    ]
+  }
+  </script>
+  <style>
+    /*
+      Design direction — three possibilities:
+      1. Evening jazz lounge vinyl sleeve: deep burgundy velvet, gold foil rules, smoky charcoal room.
+      2. Concert recital program on warm ivory cotton stock: ivory ground matching the existing logo, deep crimson accent, slate-charcoal typography, brass hairline dividers.
+      3. Practice room acoustic wall: natural birch wood slats, matte black piano keys, sage felt damper strip.
+
+      Chosen: #2 (Concert recital program on warm ivory stock) — it pairs seamlessly with the academy's
+      existing ivory/crimson/brass logo, feels refined and welcoming to adults 20–70, and reads like an
+      actual printed music academy brochure rather than a generic app. Dark mode dims the lights to
+      a quiet evening recital hall (deep espresso-charcoal ground with warm ivory text and brighter crimson/brass accents).
+    */
+
+    :root {
+      --bg: #f8f5ef;
+      --surface: #fdfbf7;
+      --surface-alt: #f0ebe1;
+      --ink: #2b303a;
+      --ink-muted: #5b616e;
+      --crimson: #8f1d2c;
+      --crimson-soft: #a42638;
+      --crimson-tint: rgba(143, 29, 44, 0.08);
+      --brass: #947c56;
+      --rule: #ddd4c4;
+      --btn-ink: #fdfbf7;
+      --key-dark: #2f3542;
+      --key-light: #fffdf9;
+      --shadow: 0 10px 30px rgba(43, 48, 58, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171514;
+        --surface: #201d1b;
+        --surface-alt: #282421;
+        --ink: #f3eee5;
+        --ink-muted: #bdb4a6;
+        --crimson: #d95d6c;
+        --crimson-soft: #e47280;
+        --crimson-tint: rgba(217, 93, 108, 0.14);
+        --brass: #c4ab82;
+        --rule: #3a342e;
+        --btn-ink: #171514;
+        --key-dark: #151417;
+        --key-light: #ebe6dc;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 16px;
+      padding-bottom: calc(88px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .serif {
+      font-family: "Hahmlet", "Bodoni Moda", Georgia, serif;
+    }
+
+    .display-latin {
+      font-family: "Bodoni Moda", "Hahmlet", Georgia, serif;
+    }
+
+    /* Layout container */
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 245, 239, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .masthead {
+        background: rgba(23, 21, 20, 0.9);
+      }
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 58px;
+      padding: 8px 20px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      color: var(--crimson);
+      font-size: 17px;
+      line-height: 1;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      min-width: 0;
+      scrollbar-width: none;
+    }
+
+    .nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav a {
+      padding: 8px 10px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      border-radius: 6px;
+      transition: color 0.15s, background 0.15s;
+    }
+
+    .nav a:active,
+    .nav a:hover {
+      color: var(--crimson);
+      background: var(--crimson-tint);
+    }
+
+    /* Hero section */
+    .hero {
+      padding: 36px 0 32px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-logo-box {
+      background: #f9f6f0;
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 14px;
+      max-width: 300px;
+      margin: 0 auto;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-logo-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .hero-copy {
+      text-align: center;
+    }
+
+    .hero-title {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: clamp(28px, 6.4vw, 44px);
+      line-height: 1.28;
+      font-weight: 600;
+      margin: 0 0 14px;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .hero-title .accent {
+      color: var(--crimson);
+    }
+
+    .hero-sub {
+      font-size: 16.5px;
+      color: var(--ink-muted);
+      margin: 0 auto 14px;
+      max-width: 520px;
+      word-break: keep-all;
+    }
+
+    .hero-loc {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin: 0 auto 24px;
+      padding: 8px 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--brass);
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: keep-all;
+      max-width: 100%;
+    }
+
+    .hero-loc .pin {
+      color: var(--crimson);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 8px;
+      font-size: 15.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--crimson);
+      color: var(--btn-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--crimson-soft);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--brass);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-alt);
+    }
+
+    /* Key divider motif */
+    .key-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 28px 0 0;
+      color: var(--brass);
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+
+    .key-divider::before,
+    .key-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    /* Facts strip */
+    .facts-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* Benefit banner */
+    .benefit-banner {
+      margin: 24px 0 4px;
+      padding: 18px 22px;
+      background: var(--crimson-tint);
+      border: 1px solid var(--crimson);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+    }
+
+    .benefit-main {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .benefit-title {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: clamp(18px, 4vw, 21px);
+      font-weight: 600;
+      color: var(--crimson);
+      word-break: keep-all;
+    }
+
+    .benefit-sub {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .fact {
+      padding: 20px 14px;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+      border-right: 1px solid var(--rule);
+    }
+
+    .fact:nth-child(2n) {
+      border-right: 0;
+    }
+
+    .fact:nth-last-child(-n+2) {
+      border-bottom: 0;
+    }
+
+    .fact-num {
+      font-family: "Bodoni Moda", "Hahmlet", Georgia, serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--crimson);
+      line-height: 1.2;
+    }
+
+    .fact-label {
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* Generic sections */
+    .section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: clamp(23px, 4.5vw, 30px);
+      font-weight: 600;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 15.5px;
+      word-break: keep-all;
+    }
+
+    /* Strength list — printed recital program style */
+    .program-list {
+      border-top: 1px solid var(--ink);
+    }
+
+    .program-row {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 14px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .program-num {
+      font-family: "Bodoni Moda", Georgia, serif;
+      font-size: 22px;
+      font-style: italic;
+      color: var(--crimson);
+      line-height: 1.25;
+      padding-top: 2px;
+    }
+
+    .program-row h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+    }
+
+    .program-row p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 15.5px;
+      word-break: keep-all;
+    }
+
+    /* Curriculum interactive tabs */
+    .tab-bar {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border: 1px solid var(--brass);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      background: var(--surface);
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      min-height: 48px;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--crimson);
+      color: var(--btn-ink);
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 22px 20px;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .genre-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .genre-item {
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .genre-item:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .genre-item h4 {
+      margin: 0 0 4px;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .genre-item p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* Notice / Consultation info */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .info-sheet {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .info-sheet h3 {
+      margin: 0 0 14px;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .kv-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .kv-list li {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 15px;
+      align-items: baseline;
+    }
+
+    .kv-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .kv-label {
+      color: var(--ink-muted);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .kv-val {
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .kv-val a.inline-link {
+      color: var(--crimson);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Map */
+    .map-card {
+      margin-top: 20px;
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .map-frame {
+      display: block;
+      width: 100%;
+      height: 260px;
+      border: 0;
+      background: var(--surface-alt);
+    }
+
+    .map-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 18px;
+      border-top: 1px solid var(--rule);
+      font-size: 14.5px;
+    }
+
+    .map-footer .addr-note {
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* FAQ accordion */
+    .faq-list {
+      border-top: 1px solid var(--ink);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 4px;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      color: var(--crimson);
+      flex-shrink: 0;
+      line-height: 1;
+      transition: transform 0.15s ease;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-body {
+      padding: 0 4px 18px;
+      font-size: 15px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* Links & Social */
+    .channel-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .channel-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 54px;
+      padding: 12px 18px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .channel-link:active,
+    .channel-link:hover {
+      border-color: var(--crimson);
+      background: var(--crimson-tint);
+    }
+
+    .channel-meta {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 28px 0 18px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .footer .footer-brand {
+      font-family: "Bodoni Moda", Georgia, serif;
+      font-size: 16px;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    /* Sticky bottom call bar (mobile first) */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 10px;
+    }
+
+    .bottom-bar .btn {
+      min-height: 46px;
+      padding: 0 12px;
+      font-size: 15px;
+    }
+
+    /* Wide screen adaptations */
+    @media (min-width: 720px) {
+      body {
+        padding-bottom: 36px;
+      }
+
+      .hero {
+        padding: 56px 0 44px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 44px;
+        text-align: left;
+      }
+
+      .hero-copy {
+        text-align: left;
+      }
+
+      .hero-sub {
+        margin: 0 0 14px;
+      }
+
+      .hero-loc {
+        margin: 0 0 26px;
+      }
+
+      .hero-actions {
+        justify-content: flex-start;
+      }
+
+      .facts-strip {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .fact {
+        border-bottom: 0;
+      }
+
+      .fact:nth-child(2n) {
+        border-right: 1px solid var(--rule);
+      }
+
+      .fact:last-child {
+        border-right: 0;
+      }
+
+      .genre-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 28px;
+      }
+
+      .genre-item {
+        border-bottom: 1px dashed var(--rule);
+        padding-bottom: 14px;
+      }
+
+      .genre-item:nth-last-child(-n+2) {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .channel-row {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .bottom-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span>레드재즈피아노</span>
+      </a>
+      <nav class="nav" aria-label="페이지 이동">
+        <a href="#about">소개</a>
+        <a href="#lesson">수업 안내</a>
+        <a href="#faq">질문</a>
+        <a href="#visit">오시는 길</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-logo-box">
+            <img src="logo.png" alt="레드재즈피아노 로고">
+          </div>
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              주안역 1분,<br>
+              <span class="accent">22주년</span> 성인 취미<br>
+              피아노 · 기타
+            </h1>
+            <p class="hero-sub">
+              악보를 못 봐도 괜찮습니다. 치고 싶었던 그 한 곡부터,
+              원하는 장르 병행 수업까지 1:1로 맞춰 배우는 어른들의 음악 공간, 레드재즈피아노입니다.
+            </p>
+            <div class="hero-loc">
+              <span class="pin" aria-hidden="true">●</span>
+              <span>주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층 · 지하주차장 이용 가능</span>
+            </div>
+            <div class="hero-actions">
+              <a href="tel:032-442-9984" class="btn btn-primary">전화 상담 032-442-9984</a>
+              <a href="#visit" class="btn btn-outline">위치 · 운영시간 보기</a>
+            </div>
+          </div>
+        </div>
+        <div class="key-divider display-latin">Est. 2005 · Red Jazz Piano</div>
+      </div>
+    </section>
+
+    <!-- Key facts strip -->
+    <div class="wrap">
+      <div class="facts-strip">
+        <div class="fact">
+          <div class="fact-num">22년</div>
+          <div class="fact-label">성인 전문 운영 (2005~)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-num">1:1</div>
+          <div class="fact-label">원하는 곡 맞춤 레슨</div>
+        </div>
+        <div class="fact">
+          <div class="fact-num">무제한</div>
+          <div class="fact-label">예약 없이 자유 연습실</div>
+        </div>
+        <div class="fact">
+          <div class="fact-num">1분</div>
+          <div class="fact-label">주안역 4번 출구 도보</div>
+        </div>
+      </div>
+
+      <div class="benefit-banner" role="note" aria-label="등록 할인 혜택">
+        <div class="benefit-main">
+          <div class="benefit-title">3개월 등록 시 5만원 할인</div>
+          <div class="benefit-sub">자세한 수강 안내는 전화나 방문 상담 시 편하게 알려드립니다.</div>
+        </div>
+        <a href="tel:032-442-9984" class="btn btn-primary" style="min-height:44px; padding:0 18px; font-size:14.5px;">할인 문의하기</a>
+      </div>
+    </div>
+
+    <!-- Why Red Jazz Piano -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">레드재즈피아노가 편한 이유</h2>
+          <p class="section-desc">20대부터 70대까지, 퇴근길이나 여유 시간에 부담 없이 다니실 수 있게 운영합니다.</p>
+        </div>
+
+        <div class="program-list">
+          <article class="program-row">
+            <div class="program-num">01</div>
+            <div>
+              <h3>원하는 장르 병행 수업 가능</h3>
+              <p>클래식, OST, 가요 코드 반주, 재즈 등 원하는 장르를 함께 병행하며 첫 레슨부터 치고 싶던 곡으로 시작할 수 있습니다.</p>
+            </div>
+          </article>
+          <article class="program-row">
+            <div class="program-num">02</div>
+            <div>
+              <h3>22년 한자리를 지켜 온 성인 전문 학원</h3>
+              <p>아이들 틈에서 눈치 볼 필요 없이, 비슷한 속도와 고민을 가진 성인 수강생들만의 차분한 분위기에서 배웁니다.</p>
+            </div>
+          </article>
+          <article class="program-row">
+            <div class="program-num">03</div>
+            <div>
+              <h3>상주 선생님과 유연한 스케줄 조율</h3>
+              <p>교대근무·불규칙한 퇴근 시간에도 요일과 시간을 편하게 맞출 수 있습니다. 사전 예약 시 오전 수업도 가능합니다.</p>
+            </div>
+          </article>
+          <article class="program-row">
+            <div class="program-num">04</div>
+            <div>
+              <h3>연습실 확장! 평일, 주말 연습실 예약 없이 자유롭게 무제한 이용 가능</h3>
+              <p>더 쾌적하고 넉넉하게 연습하실 수 있도록 연습실을 확장했습니다. 집에 악기가 없어도 평일과 주말 언제든 예약 없이 자유롭게 이용하실 수 있으며, 기타·악보도 무료로 쓰실 수 있습니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lesson / Curriculum -->
+    <section id="lesson" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">수업 안내</h2>
+          <p class="section-desc">피아노와 기타 모두 완전 처음이신 분부터 다시 시작하시는 분까지 1:1로 진행합니다.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="레슨 과목 선택">
+          <button type="button" class="tab-btn" role="tab" id="tab-piano" aria-selected="true" aria-controls="panel-piano">피아노</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-guitar" aria-selected="false" aria-controls="panel-guitar">기타</button>
+        </div>
+
+        <div id="panel-piano" class="tab-panel active" role="tabpanel" aria-labelledby="tab-piano">
+          <div class="genre-grid">
+            <div class="genre-item">
+              <h4>클래식 · 뉴에이지</h4>
+              <p>쇼팽, 이루마, 히사이시 조 등 좋아하는 서정적인 연주곡을 내 속도에 맞춰 완성합니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>영화 · 드라마 OST</h4>
+              <p>귀에 익은 멜로디로 양손 감각을 자연스럽게 익혀, 첫 곡의 성취감을 빠르게 경험합니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>가요 · 팝 코드 반주</h4>
+              <p>어려운 클래식 악보 없이도 코드만으로 노래 반주와 연주를 즐기실 수 있게 정리해 드립니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>재즈 피아노</h4>
+              <p>스윙 리듬, 재즈 보이싱, 간단한 애드리브까지 취미 눈높이에 맞춰 재미있게 다룹니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-guitar" class="tab-panel" role="tabpanel" aria-labelledby="tab-guitar">
+          <div class="genre-grid">
+            <div class="genre-item">
+              <h4>통기타 (어쿠스틱)</h4>
+              <p>기본 코드 잡기, 스트로크·아르페지오 반주부터 좋아하는 가요·팝 완곡까지 차근차근 배웁니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>클래식 기타</h4>
+              <p>부드러운 나일론 줄로 멜로디와 반주를 함께 연주하는 솔로곡 레슨을 진행합니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>핑거스타일 기초</h4>
+              <p>기타 한 대로 반주와 멜로디를 모두 채우는 연주법을 입문자 눈높이로 풀어 드립니다.</p>
+            </div>
+            <div class="genre-item">
+              <h4>악기 · 악보 무료 이용</h4>
+              <p>학원에 준비된 기타와 악보를 무료로 쓰실 수 있어 퇴근길에 빈손으로 오셔도 됩니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">자주 묻는 질문</h2>
+          <p class="section-desc">처음 방문하시기 전에 많이 궁금해하시는 내용을 모았습니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>악보를 전혀 못 보는데 시작할 수 있나요?</summary>
+            <div class="faq-body">물론입니다. 처음 오시는 분들 대부분이 악보를 못 보시거나 어릴 때 조금 배우고 다 잊으신 상태로 시작하세요. 계이름 읽기부터 손가락 번호, 리듬까지 곡 안에서 자연스럽게 익히실 수 있게 알려드립니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary>집에 피아노나 기타가 없어도 괜찮을까요?</summary>
+            <div class="faq-body">네, 괜찮습니다. 더 쾌적하게 쓰실 수 있도록 연습실을 확장했으며, 평일·주말 연습실을 예약 없이 자유롭게 무제한으로 이용하실 수 있습니다. 기타와 악보도 학원에서 무료로 이용하실 수 있습니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary>상담이나 체험 레슨을 먼저 받아볼 수 있나요?</summary>
+            <div class="faq-body">첫 방문 상담과 체험 레슨이 가능합니다. 전화(032-442-9984)로 편한 시간을 먼저 잡아 주시면 대기 없이 안내해 드립니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary>오전 시간에도 수업이 가능한가요?</summary>
+            <div class="faq-body">정규 운영은 평일 낮 12시부터 밤 10시까지이며, 사전에 예약하시면 오전 수업도 조율해 드립니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary>수강 안내와 등록 상담은 어떻게 하나요?</summary>
+            <div class="faq-body">3개월 등록 시 5만원 할인 혜택을 드리고 있으며, 원하시는 과목과 목표에 맞춰 편하게 안내해 드립니다. 전화(032-442-9984)나 방문으로 부담 없이 문의해 주세요.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact -->
+    <section id="visit" class="section" style="border-bottom: 0;">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">오시는 길 · 상담 안내</h2>
+          <p class="section-desc"><strong style="color:var(--crimson);">주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층</strong> — 도보 1분 · 지하주차장 이용 가능</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-sheet">
+            <h3>위치 및 교통</h3>
+            <ul class="kv-list">
+              <li>
+                <span class="kv-label">주소</span>
+                <span class="kv-val">인천광역시 미추홀구 주안로 108<br><strong style="color:var(--crimson);">주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층</strong></span>
+              </li>
+              <li>
+                <span class="kv-label">지하철</span>
+                <span class="kv-val">주안역 지하상가 4번출구 바로 앞 (도보 1분)</span>
+              </li>
+              <li>
+                <span class="kv-label">버스 · 주차</span>
+                <span class="kv-val">학원 앞 버스정류장 · 건물 지하주차장 이용 가능</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-sheet">
+            <h3>운영시간 및 연락처</h3>
+            <ul class="kv-list">
+              <li>
+                <span class="kv-label">평일</span>
+                <span class="kv-val">12:00 ~ 22:00 (사전 예약 시 오전 수업 가능)</span>
+              </li>
+              <li>
+                <span class="kv-label">토요일</span>
+                <span class="kv-val">11:00 ~ 16:00 (주말 레슨 및 연습실 이용 가능 · 일요일 휴무)</span>
+              </li>
+              <li>
+                <span class="kv-label">전화 상담</span>
+                <span class="kv-val"><a href="tel:032-442-9984" class="inline-link">032-442-9984</a></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe class="map-frame" title="레드재즈피아노 위치 지도" src="https://maps.google.com/maps?q=37.463792,126.681801&z=16&output=embed" loading="lazy"></iframe>
+          <div class="map-footer">
+            <span class="addr-note"><strong style="color:var(--ink);">주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층</strong> · 지하주차장 이용 가능</span>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <a href="https://map.naver.com/p/search/%EB%A0%88%EB%93%9C%EC%9E%AC%EC%A6%88%ED%94%BC%EC%95%84%EB%85%B8" class="btn btn-outline" style="min-height:44px; padding:0 14px; font-size:14px;">네이버 지도</a>
+              <a href="https://map.kakao.com/link/search/%EB%A0%88%EB%93%9C%EC%9E%AC%EC%A6%88%ED%94%BC%EC%95%84%EB%85%B8" class="btn btn-outline" style="min-height:44px; padding:0 14px; font-size:14px;">카카오맵</a>
+              <a href="https://maps.google.com/?cid=17046629690051666481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" class="btn btn-outline" style="min-height:44px; padding:0 14px; font-size:14px;">구글 지도</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-brand">RED JAZZ PIANO</div>
+      <div>인천 미추홀구 주안로 108 · 주안역 지하상가 4번출구 앞 만남의 장소 경향프라자 6층 · 032-442-9984</div>
+      <div style="margin-top:4px;">2005 – 2027 · 22주년 성인전문 실용음악학원</div>
+    </div>
+  </footer>
+
+  <!-- Mobile bottom bar -->
+  <div class="bottom-bar" role="region" aria-label="빠른 상담">
+    <a href="#visit" class="btn btn-outline">오시는 길</a>
+    <a href="tel:032-442-9984" class="btn btn-primary">전화 상담 · 체험</a>
+  </div>
+
+  <script>
+    (function () {
+      // Tab switching (Piano / Guitar)
+      var tabs = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tab-panel');
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('aria-controls');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', t === btn ? 'true' : 'false');
+          });
+          panels.forEach(function (p) {
+            p.classList.toggle('active', p.id === targetId);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
